@@ -1,0 +1,9 @@
+name: Github CI/cd
+on:
+ push
+jobs: 
+ first:job:
+  runs-on: ubuntu:latest
+  steps:
+   - name: Install the first job
+     run: echo "hello i am omprakash lamichahne"
